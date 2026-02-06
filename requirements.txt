@@ -1,0 +1,21 @@
+# Core RAG dependencies
+langchain
+langchain-community
+langchain-core
+langchain-huggingface
+faiss-cpu
+sentence-transformers
+pypdf
+
+# UI
+streamlit
+
+# API (optional)
+flask
+
+# LLM options (choose one or more)
+langchain-ollama  # For free local LLM
+# langchain-openai  # Uncomment if using OpenAI
+
+# Utilities
+python-dotenv
